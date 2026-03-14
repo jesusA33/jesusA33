@@ -1,67 +1,43 @@
-# ⚡ Jesús Álvarez | Educador · Consultor · Desarrollador
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/jesus-alvarez-automation">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:tu-correo@ejemplo.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
+# <p align="center">⚡ Jesús Álvarez</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/EDUCADOR-00FF00?style=for-the-badge&logo=gitbook&logoColor=black" />
+  <img src="https://img.shields.io/badge/CONSULTOR-00BB00?style=for-the-badge&logo=google-cloud&logoColor=white" />
+  <img src="https://img.shields.io/badge/DESARROLLADOR-008800?style=for-the-badge&logo=python&logoColor=white" />
 </p>
 
 ---
 
-### 🎓 Sobre mí
-Soy **Profesor Universitario** especializado en **IA Generativa** y Consultor de Automatización. Mi misión es democratizar el acceso a la inteligencia artificial y promover la **soberanía tecnológica** mediante el uso de herramientas *self-hosted* y software libre.
-
-* **Docencia:** Impulsando el aprendizaje ágil con asistentes inteligentes.
-* **Consultoría:** Diseño de flujos RAG y automatización de procesos para negocios.
-* **Filosofía:** "La tecnología es el motor, pero la soberanía es el volante".
+### 🎓 Perfil Profesional
+Soy **Profesor Universitario** y Consultor especializado en **IA Generativa**. Mi enfoque principal es la **soberanía tecnológica** y la creación de herramientas que impulsen el desarrollo nacional mediante software libre y flujos auto-hospedados.
 
 ---
 
-### 🚀 Proyectos Destacados
+### 🚀 Proyectos de Impacto
 
-#### 🇻🇪 [Canaima UBV](https://github.com/tu-usuario/proyecto-caniama-ubv)
-Iniciativa de **código abierto y académica** que impulsa la creación de software libre en Venezuela. Demostramos que el talento local es capaz de liderar el desarrollo tecnológico soberano.
-* *Stack:* Bash, Manuales Técnicos, Imágenes de Sistema.
+* **[Eduflow AI](https://github.com/jesusA33/eduflow-ai-n8n)** *Asistente inteligente para la unidad curricular "Internet y la Web" (UBV). Optimiza el aprendizaje y la gestión docente.*
+    `n8n` · `RAG` · `IA Education`
 
-#### 🤖 Eduflow AI
-Asistente de IA diseñado como tutor para la unidad curricular "Internet y la Web" en la UBV. Optimiza el aprendizaje de los estudiantes y apoya la gestión docente en tiempo real.
-* *Impacto:* Reducción de tiempos de respuesta y agilización académica.
+* **[Canaima UBV](https://github.com/anton24j/proyecto-caniama-ubv)** *Iniciativa de software libre para fortalecer el ecosistema tecnológico en Venezuela.*
+    `Soberanía Tecnológica` · `Linux` · `Bash`
 
 ---
 
-### 🛠️ Mi Ecosistema Tecnológico
-
-**Inteligencia Artificial & Datos**
-`ChatGPT` · `Claude` · `OpenRouter` · `Groq` · `Qwen` · `Kimi` · `Z.ai` · `NotebookLM` · `PostgreSQL` · `Supabase`
-
-**Desarrollo & Automatización**
-`Python` · `JavaScript` · `Bash` · `Django` · `n8n` · `HTML/CSS` · `VS Code` · `Antigravity`
-
-**Infraestructura & Soberanía**
-`Self-hosted VPS (8GB RAM)` · `GitHub` · `Linux`
-
-> **Próximamente:** `Docker` · `LangChain` · `GraphQL`
-
----
-
-### 📈 Actividad Reciente
-* ✨ Desarrollando la arquitectura RAG para **Eduflow AI**.
-* 📦 Actualizando repositorios de **Canaima UBV**.
-* 📝 Diseñando contenido educativo para LinkedIn sobre IA.
+### 🛠️ Ecosistema & Stack (Neon Tech)
+<p align="left">
+  <img src="https://img.shields.io/badge/AI-ChatGPT%20|%20Claude%20|%20Groq%20|%20Kimi-00FF00?style=flat-square" />
+  <img src="https://img.shields.io/badge/Backend-Python%20|%20Django%20|%20n8n-00CC00?style=flat-square" />
+  <img src="https://img.shields.io/badge/Data-Postgres%20|%20Supabase-00AA00?style=flat-square" />
+  <img src="https://img.shields.io/badge/Infra-VPS%20Self--hosted%20(8GB)-008800?style=flat-square" />
+</p>
 
 ---
 
 ### 🤝 Conectemos
-¿Buscas optimizar tus flujos de trabajo con IA o necesitas asesoría académica?
+¿Interesado en optimizar procesos con IA o en proyectos de soberanía digital?
 
-* 📧 **Contacto directo:** [Haz clic aquí para enviarme un correo](mailto:tu-correo@ejemplo.com)
-* 📅 **Consultoría:** Disponible para proyectos de automatización y arquitectura de agentes.
-* 🔗 **LinkedIn:** [In/jesus-alvarez-automation](https://www.linkedin.com/in/jesus-alvarez-automation)
+* 💼 [LinkedIn: jesus-alvarez-automation](https://www.linkedin.com/in/jesus-alvarez-automation)
+* 📩 [Agendar Consultoría](mailto:tu-correo@ejemplo.com)
 
----
 <p align="center">
-  <i>"Desarrollando tecnología con propósito y visión soberana."</i>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00FF00&height=100&section=footer" />
 </p>
